@@ -32,7 +32,7 @@
   "alternateName": "Fontanella Producciones",
   "description": "Productora cultural y educativa especializada en experiencias narrativas inclusivas: teatro, títeres, cuentacuentos, música y videocuentos para colegios, bibliotecas, familias y centros de mayores en Madrid y Asturias.",
   "email": "fontanellaproducciones@gmail.com",
-  "telephone": "+34656604149",
+  "telephone": "+34600627593",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Pozuelo de Alarcón",
@@ -137,7 +137,7 @@
       "name": "¿Cómo se contrata una función de Fontanella Producciones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49."
+        "text": "Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593."
       }
     }
   ]
@@ -982,6 +982,10 @@
   .fc-elementos{--fc-color:#2779F5;}
   .fc-raices{--fc-color:#5C8A3A;}
   .fc-memoria{--fc-color:#D3024F;}
+  .fc-estaciones{--fc-color:#C77700;}
+  .fc-gen27{--fc-color:#0D3F8F;}
+  .fc-versos{--fc-color:#8E3B8A;}
+  .fc-tarde{--fc-color:#A9764F;}
   .cat-content p{font-size:15px;line-height:1.65;margin:0 0 14px;opacity:0.85;}
   .cat-content ul.check-list{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-direction:column;gap:8px;}
   .cat-content ul.check-list li{font-size:14.5px;line-height:1.5;padding-left:24px;position:relative;opacity:0.85;}
@@ -1021,6 +1025,9 @@
     max-width:100%;white-space:normal;word-break:break-word;text-align:center;
   }
   .cta-btn:hover{background:#b3023f;}
+  .home-catalogo{display:table;margin:24px auto 0;}
+  /* franjas con boton de catalogo: crecen con su contenido para que no se salga */
+  #catHeroEspectaculos,#catHeroProyectos,#catHeroMayores{height:auto;min-height:165px;padding:14px 20px 16px;}
 
   .web-cta-box{
     margin:26px 0;padding:28px 22px;border-radius:20px;text-align:center;
@@ -1521,6 +1528,7 @@
     <ul id="cardLinks"></ul>
   </div>
   </div>
+  <a class="cta-btn home-catalogo" href="/descargas/Catalogo-Fontanella-2027.pdf" download="Catalogo-Fontanella-2027.pdf">Descarga nuestro catálogo 2027</a>
 </section>
 
 <div class="wrap home-contact-close">
@@ -1538,7 +1546,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -1556,7 +1564,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -1732,7 +1740,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -1750,7 +1758,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -1821,6 +1829,7 @@
         <span class="eyebrow">Fontanella Proyectos · Cultura · Inclusión</span>
         <h2>Proyectos culturales que generan participación y dejan huella.</h2>
         <p>Diseñamos programas para bibliotecas, escuelas, centros de mayores y comunidades, combinando actividades presenciales, creación colectiva, audiovisual y materiales reutilizables.</p>
+        <a href="/descargas/Catalogo-Fontanella-2027.pdf" download="Catalogo-Fontanella-2027.pdf" class="hero-cta-btn">Descarga nuestro catálogo 2027</a>
       </div>
     </div>
     <div class="cat-content">
@@ -1841,6 +1850,24 @@
             <span class="eyebrow c-proyectos">Bibliotecas y colegios</span>
             <h4>Los Cinco Elementos</h4>
             <p>Un ciclo de cinco sesiones que convierte cualquier sala en un mundo entero, sin más equipo que una maleta.</p>
+            <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="type-card" href="/proyectos/las-cuatro-estaciones/" data-scroll-to="cs-cuatro-estaciones" data-page="proyectos">
+          <div class="type-card-img-wrap"><img src="/img/3181103175.jpg" alt="Flores de papel hechas en un taller creativo" loading="lazy"></div>
+          <div class="type-card-body">
+            <span class="eyebrow c-proyectos">Bibliotecas y colegios</span>
+            <h4>Las Cuatro Estaciones</h4>
+            <p>Cuatro sesiones de cuento y taller: una estación, una emoción y una creación para llevarse a casa.</p>
+            <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="type-card" href="/proyectos/la-generacion-del-27-para-ninos/" data-scroll-to="cs-generacion-27" data-page="proyectos">
+          <div class="type-card-img-wrap"><img src="/img/e030e57db0.jpg" alt="Dibujos de colores hechos en un taller creativo" loading="lazy"></div>
+          <div class="type-card-body">
+            <span class="eyebrow c-proyectos">Centenario 2027</span>
+            <h4>La Generación del 27 contada a los niños</h4>
+            <p>Cuentos, música y talleres para descubrir a unos jóvenes amigos para quienes la poesía era un juego.</p>
             <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
           </div>
         </a>
@@ -1872,11 +1899,29 @@
           </div>
         </a>
         <a class="type-card" href="/proyectos/memoria-viva/" data-scroll-to="cs-memoria-viva" data-page="proyectos">
-          <div class="type-card-img-wrap"><img src="/img/d59cb80906.jpg" alt="Encuentro intergeneracional de Memoria Viva" loading="lazy"></div>
+          <div class="type-card-img-wrap"><img src="/img/792a0a960a.jpg" alt="Una mujer mayor cuenta una historia con una caja de música en las manos" loading="lazy"></div>
           <div class="type-card-body">
-            <span class="eyebrow c-proyectos">Intergeneracional</span>
+            <span class="eyebrow c-proyectos">Centros de mayores</span>
             <h4>Memoria Viva</h4>
-            <p>Encuentros entre niños y mayores que no se conocen, para preguntarse y sorprenderse.</p>
+            <p>Taller de narración oral para mayores: los recuerdos de cada uno se convierten en una historia de todos.</p>
+            <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="type-card" href="/proyectos/versos-de-la-generacion-del-27/" data-scroll-to="cs-versos-27" data-page="proyectos">
+          <div class="type-card-img-wrap"><img src="/img/68e08b25f2.jpg" alt="Dos personas mayores conversan junto a una maleta con objetos antiguos" loading="lazy"></div>
+          <div class="type-card-body">
+            <span class="eyebrow c-proyectos">Centros de mayores</span>
+            <h4>Versos de la Generación del 27</h4>
+            <p>Taller de narración oral para mayores: un verso como chispa y una historia propia en voz alta.</p>
+            <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
+          </div>
+        </a>
+        <a class="type-card" href="/proyectos/mas-vale-tarde/" data-scroll-to="cs-mas-vale-tarde" data-page="proyectos">
+          <div class="type-card-img-wrap"><img src="/img/63ecd3b6b1.jpg" alt="Grupo de personas mayores en círculo con música de guitarra" loading="lazy"></div>
+          <div class="type-card-body">
+            <span class="eyebrow c-proyectos">Programa anual</span>
+            <h4>Más vale tarde</h4>
+            <p>Un grupo estable de mayores se reúne cada semana para descubrir, expresarse y crear algo propio.</p>
             <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
           </div>
         </a>
@@ -1903,7 +1948,7 @@
             </button>
             <span class="share-copied" hidden>¡Copiado!</span>
           </div>
-          <p class="flagship-meta">5 sesiones de 60 min · niños de 3 a 10 años con familias · bibliotecas y centros culturales · ciclo completo o sesiones sueltas</p>
+          <p class="flagship-meta">5 sesiones de 60 min · niños de 3 a 8 años con familias · bibliotecas y centros culturales · ciclo completo o sesiones sueltas</p>
         </div>
 
         <div data-ssr-hide id="cs-cinco-elementos" class="flagship-card fc-elementos type-detail">
@@ -1926,7 +1971,64 @@
             </button>
             <span class="share-copied" hidden>¡Copiado!</span>
           </div>
-          <p class="flagship-meta">5 sesiones de 60 min, o versión espectáculo condensada de 50 min · niños de 3 a 10 años con familias · sin infraestructura técnica</p>
+          <p class="flagship-meta">5 sesiones de 60 min, o versión espectáculo condensada de 50 min · niños de 3 a 8 años con familias · sin infraestructura técnica</p>
+        </div>
+
+        <div data-ssr-hide id="cs-cuatro-estaciones" class="flagship-card fc-estaciones type-detail">
+          <h4><span class="fc-icon">🍂</span> Las Cuatro Estaciones</h4>
+          <p>Una sesión por estación y una emoción central en cada una. Con el mismo formato que Los Cinco Sentidos, cada encuentro une narración oral en vivo, música y un taller del que cada participante se lleva a casa un objeto hecho por él.</p>
+          <div class="flagship-photos">
+            <img src="/img/3181103175.jpg" alt="Flores de papel y celofán de colores hechas en un taller" loading="lazy">
+            <img src="/img/d303a76852.jpg" alt="Figuras creadas con manchas de tinta en un taller" loading="lazy">
+          </div>
+          <h4>Las cuatro sesiones</h4>
+          <ul class="check-list" style="--dot-color:var(--fc-color)">
+            <li><strong>Primavera</strong> · Alegría y renacer. Taller: árbol de flores en papel</li>
+            <li><strong>Verano</strong> · Energía y libertad. Taller: móvil de soles y agua</li>
+            <li><strong>Otoño</strong> · Nostalgia y calma. Taller: cuadro de hojas-emoción</li>
+            <li><strong>Invierno</strong> · Quietud y esperanza. Taller: farol de invierno</li>
+          </ul>
+          <div class="flagship-share" data-share-id="cs-cuatro-estaciones" data-share-page="proyectos" data-share-title="Las Cuatro Estaciones">
+            <button type="button" class="share-wa">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M12.02 2.5a9.47 9.47 0 0 0-8.1 14.36L2.5 21.5l4.77-1.38a9.47 9.47 0 1 0 4.75-17.62Zm5.5 13.55c-.23.66-1.34 1.27-1.85 1.32-.5.05-1 .24-3.38-.72-2.86-1.15-4.7-4.06-4.84-4.25-.14-.2-1.16-1.54-1.16-2.94s.73-2.08.99-2.36c.26-.28.57-.35.76-.35h.55c.18 0 .41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.16.29.72 1.22 1.55 1.98 1.06.98 1.96 1.28 2.25 1.43.29.14.46.12.63-.07.18-.19.75-.83.95-1.12.19-.29.38-.24.63-.14.26.1 1.67.8 1.96.95.28.14.47.21.54.33.07.13.07.72-.16 1.38Z"/></svg>
+              WhatsApp
+            </button>
+            <button type="button" class="share-copy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              Copiar enlace
+            </button>
+            <span class="share-copied" hidden>¡Copiado!</span>
+          </div>
+          <p class="flagship-meta">4 sesiones de 60 min · niños de 3 a 8 años con familias · 10 a 15 niños por sesión · ciclo completo o sesiones sueltas</p>
+        </div>
+
+        <div data-ssr-hide id="cs-generacion-27" class="flagship-card fc-gen27 type-detail">
+          <h4><span class="fc-icon">📜</span> La Generación del 27 contada a los niños</h4>
+          <p>En 2027 se cumplen cien años del homenaje a Góngora en el Ateneo de Sevilla que dio nombre a la Generación del 27. Esta propuesta cuenta a niños y niñas quiénes eran aquellos jóvenes amigos, cómo vivían, qué les unía y por qué la poesía les parecía un juego.</p>
+          <p>Cuentacuentos en directo con música original y un taller creativo en cada sesión. Los versos se presentan como juego, con imágenes, música y movimiento, sin exigir lectura previa.</p>
+          <div class="flagship-photos">
+            <img src="/img/e030e57db0.jpg" alt="Dibujos de colores hechos en un taller creativo" loading="lazy">
+            <img src="/img/d303a76852.jpg" alt="Figuras creadas con manchas de tinta en un taller" loading="lazy">
+          </div>
+          <h4>Las tres sesiones</h4>
+          <ul class="check-list" style="--dot-color:var(--fc-color)">
+            <li><strong>Los amigos de la Residencia</strong> · Jóvenes que viven juntos, se inventan juegos y se hacen amigos para siempre. Taller: nuestro retrato de grupo, dibujado entre todos</li>
+            <li><strong>La poesía se canta y se juega</strong> · Versos que viajan de boca en boca, como las canciones populares. Taller: mi metáfora, una imagen inventada a partir de un objeto</li>
+            <li><strong>Las Sinsombrero y el teatro que viajaba</strong> · Las mujeres de la generación y el teatro que llevaba la cultura a los pueblos. Taller: títere de papel y pequeña escena en grupo</li>
+          </ul>
+          <p>Pensada para bibliotecas, puede ofrecerse como actividad del centenario. Cada sesión se abre con una canción y se cierra recomendando libros de la propia biblioteca sobre la generación.</p>
+          <div class="flagship-share" data-share-id="cs-generacion-27" data-share-page="proyectos" data-share-title="La Generación del 27 contada a los niños">
+            <button type="button" class="share-wa">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M12.02 2.5a9.47 9.47 0 0 0-8.1 14.36L2.5 21.5l4.77-1.38a9.47 9.47 0 1 0 4.75-17.62Zm5.5 13.55c-.23.66-1.34 1.27-1.85 1.32-.5.05-1 .24-3.38-.72-2.86-1.15-4.7-4.06-4.84-4.25-.14-.2-1.16-1.54-1.16-2.94s.73-2.08.99-2.36c.26-.28.57-.35.76-.35h.55c.18 0 .41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.16.29.72 1.22 1.55 1.98 1.06.98 1.96 1.28 2.25 1.43.29.14.46.12.63-.07.18-.19.75-.83.95-1.12.19-.29.38-.24.63-.14.26.1 1.67.8 1.96.95.28.14.47.21.54.33.07.13.07.72-.16 1.38Z"/></svg>
+              WhatsApp
+            </button>
+            <button type="button" class="share-copy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              Copiar enlace
+            </button>
+            <span class="share-copied" hidden>¡Copiado!</span>
+          </div>
+          <p class="flagship-meta">3 sesiones de 60 min · niños de 6 a 10 años con familias · 10 a 15 niños por sesión · ciclo completo o sesiones sueltas</p>
         </div>
 
       </section>
@@ -1985,9 +2087,20 @@
 
         <div id="cs-memoria-viva" class="flagship-card fc-memoria type-detail">
           <h4><span class="fc-icon">🤝</span> Memoria Viva</h4>
-          <p>Un niño descubre que la persona mayor que tiene delante fue joven, tuvo miedos, se enamoró, viajó. Memoria Viva junta a dos generaciones que no se conocen de nada para que se cuenten, se pregunten y se sorprendan mutuamente — sin que haga falta ser familia. Antes del encuentro conjunto hay una sesión solo con los mayores, para elegir con calma qué recuerdo quieren compartir; el día del encuentro, ese recuerdo se convierte en punto de partida para que los niños escuchen, pregunten y creen algo a partir de lo que han oído.</p>
-          
-          <div class="section-photo"><img src="/img/d59cb80906.jpg" alt="Encuentro intergeneracional de Memoria Viva, con música en directo entre niños y personas mayores" loading="lazy"></div>
+          <p>Los recuerdos de cada uno se convierten en una historia de todos. A partir de un punto de partida común (un objeto, una imagen, una obra que todos conozcan), cada persona aporta sus recuerdos y entre todos se va tejiendo una historia que engloba varias historias. No es una charla ni una clase: nadie necesita ser un gran narrador ni saber dibujar.</p>
+          <div class="flagship-photos">
+            <img src="/img/792a0a960a.jpg" alt="Una mujer mayor cuenta una historia con una caja de música en las manos" loading="lazy">
+            <img src="/img/63ecd3b6b1.jpg" alt="Grupo de personas mayores en círculo con música de guitarra" loading="lazy">
+          </div>
+          <p style="font-size:12.5px;opacity:0.65;">Imágenes ilustrativas de un taller con personas mayores.</p>
+          <h4>Cómo es el taller</h4>
+          <ul class="check-list" style="--dot-color:var(--fc-color)">
+            <li><strong>Cada sesión:</strong> calentamiento y música, punto de partida, relato compartido, creación y cierre, en el que el grupo se lleva lo que ha creado</li>
+            <li><strong>Creación libre:</strong> el grupo decide cómo dar forma a la historia, sin corrección ni valoración</li>
+            <li><strong>Música:</strong> en directo y, en algunos casos, canciones originales de Ane Miren</li>
+            <li><strong>Modalidades:</strong> sesión única o ciclo de 4 sesiones, con un punto de partida distinto en cada una</li>
+            <li><strong>Incluye:</strong> materiales, y desplazamiento en Madrid y área metropolitana sin coste adicional</li>
+          </ul>
           <div class="flagship-share" data-share-id="cs-memoria-viva" data-share-page="proyectos" data-share-title="Memoria Viva">
             <button type="button" class="share-wa">
               <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M12.02 2.5a9.47 9.47 0 0 0-8.1 14.36L2.5 21.5l4.77-1.38a9.47 9.47 0 1 0 4.75-17.62Zm5.5 13.55c-.23.66-1.34 1.27-1.85 1.32-.5.05-1 .24-3.38-.72-2.86-1.15-4.7-4.06-4.84-4.25-.14-.2-1.16-1.54-1.16-2.94s.73-2.08.99-2.36c.26-.28.57-.35.76-.35h.55c.18 0 .41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.16.29.72 1.22 1.55 1.98 1.06.98 1.96 1.28 2.25 1.43.29.14.46.12.63-.07.18-.19.75-.83.95-1.12.19-.29.38-.24.63-.14.26.1 1.67.8 1.96.95.28.14.47.21.54.33.07.13.07.72-.16 1.38Z"/></svg>
@@ -1999,8 +2112,73 @@
             </button>
             <span class="share-copied" hidden>¡Copiado!</span>
           </div>
-          <p class="flagship-meta">Sesión previa solo con mayores + sesión conjunta de 90 min · niños de 3 a 17 años · sin vínculo familiar necesario</p>
+          <p class="flagship-meta">Sesiones de 90 min, sueltas o en ciclo · hasta 20 personas mayores · centros de día, residencias, aulas de cultura y asociaciones · participación voluntaria</p>
           <p>Más allá de RAÍCES y Memoria Viva: también hacemos talleres de memoria narrativa, música en directo, teatro de títeres adaptado y recogida de historias de vida como archivo oral, para residencias, centros de día y asociaciones — e impulsamos proyectos intergeneracionales ("Generaciones que cuentan") que terminan en una muestra pública, un vídeo o una pieza escénica compartida entre mayores e infancia.</p>
+          <p><a href="/propuestas-mayores/" data-nav="propuestas-mayores">Ver todas las propuestas para centros de mayores →</a></p>
+        </div>
+
+        <div id="cs-versos-27" class="flagship-card fc-versos type-detail">
+          <h4><span class="fc-icon">🎸</span> Versos de la Generación del 27</h4>
+          <p>Un verso como chispa, una historia propia en voz alta, con música y escena. Con versos de Gerardo Diego, Federico García Lorca, Rafael Alberti, Vicente Aleixandre, Concha Méndez, María Enciso y María Zambrano, cada persona recuerda o inventa una historia y la cuenta en voz alta. Nadie necesita saber de poesía ni escribir.</p>
+          <div class="flagship-photos">
+            <img src="/img/68e08b25f2.jpg" alt="Dos personas mayores conversan junto a una maleta con objetos antiguos" loading="lazy">
+            <img src="/img/792a0a960a.jpg" alt="Una mujer mayor cuenta una historia con una caja de música en las manos" loading="lazy">
+            <img src="/img/63ecd3b6b1.jpg" alt="Grupo de personas mayores en círculo con música de guitarra" loading="lazy">
+          </div>
+          <p style="font-size:12.5px;opacity:0.65;">Imágenes ilustrativas de un taller con personas mayores.</p>
+          <h4>Cinco formatos para elegir</h4>
+          <ul class="check-list" style="--dot-color:var(--fc-color)">
+            <li><strong>La guitarra es un pozo</strong> (60 min) · Objetos y sonidos que guardan historias</li>
+            <li><strong>Lo que el tiempo no borra</strong> (60 min) · Música, luz y personas queridas</li>
+            <li><strong>Un cuento entre todos</strong> (60 min) · Creación colectiva, sin hablar de uno mismo</li>
+            <li><strong>Recorrido completo</strong> (75 min) · Combina los tres formatos anteriores</li>
+            <li><strong>Taller ampliado</strong> (2 o 3 sesiones) · Tiempo para contar, poner música y llevar la historia a escena en una pequeña muestra final</li>
+          </ul>
+          <p>Los autores, los versos, la duración y el número de sesiones se adaptan a lo que más interese a cada ayuntamiento, incluso con voces del territorio. Aportamos todos los materiales, la guitarra o caja de música y un altavoz portátil; el centro facilita una sala tranquila y sin barreras, con sillas en círculo.</p>
+          <div class="flagship-share" data-share-id="cs-versos-27" data-share-page="proyectos" data-share-title="Versos de la Generación del 27">
+            <button type="button" class="share-wa">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M12.02 2.5a9.47 9.47 0 0 0-8.1 14.36L2.5 21.5l4.77-1.38a9.47 9.47 0 1 0 4.75-17.62Zm5.5 13.55c-.23.66-1.34 1.27-1.85 1.32-.5.05-1 .24-3.38-.72-2.86-1.15-4.7-4.06-4.84-4.25-.14-.2-1.16-1.54-1.16-2.94s.73-2.08.99-2.36c.26-.28.57-.35.76-.35h.55c.18 0 .41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.16.29.72 1.22 1.55 1.98 1.06.98 1.96 1.28 2.25 1.43.29.14.46.12.63-.07.18-.19.75-.83.95-1.12.19-.29.38-.24.63-.14.26.1 1.67.8 1.96.95.28.14.47.21.54.33.07.13.07.72-.16 1.38Z"/></svg>
+              WhatsApp
+            </button>
+            <button type="button" class="share-copy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              Copiar enlace
+            </button>
+            <span class="share-copied" hidden>¡Copiado!</span>
+          </div>
+          <p class="flagship-meta">Sesiones de 60 a 75 min · 15 a 20 personas por grupo · sin experiencia previa · adaptable a otros rangos de edad</p>
+          <p><a href="/propuestas-mayores/" data-nav="propuestas-mayores">Ver todas las propuestas para centros de mayores →</a></p>
+        </div>
+
+        <div id="cs-mas-vale-tarde" class="flagship-card fc-tarde type-detail">
+          <h4><span class="fc-icon">🌻</span> Más vale tarde</h4>
+          <p>Un grupo estable de personas mayores se reúne una vez por semana, en el propio centro, para descubrir lo que sabe hacer, probar nuevas formas de expresión (cuentos, poesía, pintura, teatro y canción) y crear algo propio juntas. Cada sesión empieza con respiración y movimientos suaves.</p>
+          <p>El objetivo es crear vínculos y sentimiento de pertenencia que continúen tras el programa, como medida preventiva frente a la soledad no deseada.</p>
+          <div class="flagship-photos">
+            <img src="/img/63ecd3b6b1.jpg" alt="Grupo de personas mayores en círculo con música de guitarra" loading="lazy">
+            <img src="/img/792a0a960a.jpg" alt="Una mujer mayor cuenta una historia con una caja de música en las manos" loading="lazy">
+          </div>
+          <p style="font-size:12.5px;opacity:0.65;">Imágenes ilustrativas de un taller con personas mayores.</p>
+          <h4>Cómo es el programa</h4>
+          <ul class="check-list" style="--dot-color:var(--fc-color)">
+            <li><strong>Ciclo 1</strong> (seis meses) · Descubrir, con muestra en el centro</li>
+            <li><strong>Ciclo 2</strong> (seis meses) · Profundizar y sostenerse, con muestra final y decisión del grupo sobre cómo sigue</li>
+            <li>Abierto a todas las personas del centro, incluidas las que tienen deterioro cognitivo leve. Ninguna actividad exige leer, escribir, pintar ni cantar</li>
+            <li>Evaluación al inicio y a los 6 y 12 meses, con informe del primer ciclo e informe final para el ayuntamiento</li>
+            <li>El ayuntamiento facilita una sala, una persona de referencia en el centro y la difusión; Fontanella aporta los materiales y los desplazamientos</li>
+          </ul>
+          <div class="flagship-share" data-share-id="cs-mas-vale-tarde" data-share-page="proyectos" data-share-title="Más vale tarde">
+            <button type="button" class="share-wa">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M12.02 2.5a9.47 9.47 0 0 0-8.1 14.36L2.5 21.5l4.77-1.38a9.47 9.47 0 1 0 4.75-17.62Zm5.5 13.55c-.23.66-1.34 1.27-1.85 1.32-.5.05-1 .24-3.38-.72-2.86-1.15-4.7-4.06-4.84-4.25-.14-.2-1.16-1.54-1.16-2.94s.73-2.08.99-2.36c.26-.28.57-.35.76-.35h.55c.18 0 .41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.16.29.72 1.22 1.55 1.98 1.06.98 1.96 1.28 2.25 1.43.29.14.46.12.63-.07.18-.19.75-.83.95-1.12.19-.29.38-.24.63-.14.26.1 1.67.8 1.96.95.28.14.47.21.54.33.07.13.07.72-.16 1.38Z"/></svg>
+              WhatsApp
+            </button>
+            <button type="button" class="share-copy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              Copiar enlace
+            </button>
+            <span class="share-copied" hidden>¡Copiado!</span>
+          </div>
+          <p class="flagship-meta">Programa anual: 40 sesiones semanales de 2 horas · grupo estable de 10 a 14 personas · centros de mayores y centros culturales municipales</p>
           <p><a href="/propuestas-mayores/" data-nav="propuestas-mayores">Ver todas las propuestas para centros de mayores →</a></p>
         </div>
       </section>
@@ -2038,7 +2216,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -2056,7 +2234,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -2222,7 +2400,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -2240,7 +2418,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -2311,11 +2489,21 @@
         <span class="eyebrow">Espectáculos</span>
         <h2>Espectáculos en directo</h2>
         <p>Teatro, títere y cuentacuentos en directo. Espectáculos que viajan a cada rincón: no hace falta un gran escenario, con un rincón y ganas de escuchar ya cabe la magia.</p>
+        <a href="/descargas/Catalogo-Fontanella-2027.pdf" download="Catalogo-Fontanella-2027.pdf" class="hero-cta-btn">Descarga nuestro catálogo 2027</a>
       </div>
     </div>
     <div class="cat-content">
       <button type="button" class="detail-back-link" data-back-page="espectaculos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M15 18l-6-6 6-6"/></svg> Volver a todos los espectáculos</button>
       <div class="type-grid" id="espectaculos-type-grid">
+        <a class="type-card" href="/espectaculos/el-cuento-de-marigorreta/" data-scroll-to="marigorreta" data-page="espectaculos">
+          <div class="type-card-img-wrap"><img src="/img/ee0c6dfe61.jpg" alt="Función de El cuento de Marigorreta, con la actriz y los títeres en el teatrillo" loading="lazy"></div>
+          <div class="type-card-body">
+            <span class="eyebrow c-espectaculos">Teatro musical</span>
+            <h4>El cuento de Marigorreta</h4>
+            <p>Teatro infantil con títeres y canciones originales: el público ayuda a Marigorreta a recuperar la alegría.</p>
+            <span class="type-card-link">Ver el espectáculo <span class="arrow">→</span></span>
+          </div>
+        </a>
         <a class="type-card" href="/espectaculos/cuentacuentos-y-cantacuentos/" data-scroll-to="cuentacuentos" data-page="espectaculos">
           <div class="type-card-img-wrap"><img src="/img/6ced91b55c.jpg" decoding="async" data-fill-from="#cuentacuentos .flagship-photos img" alt="Cuentacuentos y Cantacuentos"></div>
           <div class="type-card-body">
@@ -2361,16 +2549,36 @@
             <span class="type-card-link">Saber más <span class="arrow">→</span></span>
           </div>
         </a>
-        <a class="type-card" href="#conciertos" data-scroll-to="conciertos" data-page="espectaculos">
+        <a class="type-card" href="/espectaculos/conciertos-para-bebes/" data-scroll-to="conciertos" data-page="espectaculos">
           <div class="type-card-img-wrap placeholder" style="--ph-bg:rgba(232,43,20,0.10);"><span class="ph-icon">🎵</span></div>
           <div class="type-card-body">
-            <span class="eyebrow c-espectaculos">Próximamente</span>
-            <h4>Conciertos pedagógicos</h4>
-            <p>Sesiones con música en directo, para bibliotecas, centros culturales, colegios y más, desde bebés hasta mayores.</p>
-            <span class="type-card-link">Saber más <span class="arrow">→</span></span>
+            <span class="eyebrow c-espectaculos">De 0 a 3 años</span>
+            <h4>Conciertos pedagógicos para bebés</h4>
+            <p>Cuentos que suenan, historias que viven: teatro y música en directo para bebés y sus familias.</p>
+            <span class="type-card-link">Ver el espectáculo <span class="arrow">→</span></span>
           </div>
         </a>
       </div>
+
+      <section id="marigorreta" class="type-detail">
+        <span class="eyebrow c-espectaculos">Teatro musical · De 3 a 7 años</span>
+        <h3>El cuento de Marigorreta</h3>
+        <p>Teatro infantil musical para niños y niñas de 3 a 7 años y sus familias. Una actriz da vida a Fontanella y manipula los tres títeres. Marigorreta, una niña feliz que va a ver a su abuela, se cruza con el mago Rocko Non Cuore, que le roba la alegría con un hechizo. Solo podrá deshacerlo con la ayuda del público.</p>
+        <div class="flagship-photos">
+          <img src="/img/ee0c6dfe61.jpg" alt="Función de El cuento de Marigorreta en el teatrillo" loading="lazy">
+          <img src="/img/9f628b2827.jpg" alt="La actriz con los títeres de Marigorreta y su abuela" loading="lazy">
+          <img src="/img/3d6913af74.jpg" alt="El títere de Marigorreta" loading="lazy">
+        </div>
+        <ul class="check-list" style="--dot-color:var(--yellow)">
+          <li><strong>Duración:</strong> 40 minutos, ampliable con una animación final</li>
+          <li><strong>Montaje:</strong> 20 minutos; desmontaje, 15 minutos</li>
+          <li><strong>Espacios:</strong> salas de teatro, aulas de Educación Infantil y bibliotecas</li>
+          <li><strong>Cuatro canciones originales:</strong> Soy Marigorreta, Rocko Non Cuore, La canción de los abrazos y El corro del buen rollo</li>
+          <li><strong>Valores:</strong> afectos y cuidado de los abuelos, inteligencia emocional, ayudar y ser ayudado, participación e iniciación al verso y la prosa</li>
+          <li><strong>Versión navideña:</strong> la función se puede adaptar a Navidad</li>
+        </ul>
+        <p style="font-size:13.5px;opacity:0.7;">Dirección, dramaturgia y música original de Ane Miren Lafuente. Títeres: Oscar Vidal. Fotografía: Abel Bordón.</p>
+      </section>
 
       <section id="cuentacuentos" class="type-detail">
         <span class="eyebrow c-espectaculos">Narración oral</span>
@@ -2418,10 +2626,25 @@
       </section>
 
       <section id="conciertos" class="type-detail">
-        <span class="eyebrow c-espectaculos">Próximamente</span>
-        <h3>Conciertos pedagógicos</h3>
-        <p>Sesiones que combinan música en directo y narración, pensadas para bibliotecas, centros culturales, colegios, asociaciones y cualquier espacio que quiera programar un concierto pedagógico.</p>
-        <p>Hay propuestas para todas las edades, desde bebés hasta personas mayores, y se adaptan al espacio disponible: aula, biblioteca, salón de actos, centro cultural o patio.</p>
+        <span class="eyebrow c-espectaculos">Teatro y música en directo · De 0 a 3 años</span>
+        <h3>Conciertos pedagógicos para bebés</h3>
+        <p><strong>Cuentos que suenan, historias que viven.</strong> Una experiencia teatral y musical en la que la música, la narración, los personajes y la escenografía se unen para crear una historia viva que los bebés no solo escuchan, sino que viven. No es un concierto de canciones sueltas: cada concierto cuenta una historia con planteamiento, nudo y desenlace, con las canciones integradas en la trama.</p>
+        <p>Ane Miren interpreta al personaje principal con vestuario, títeres y objetos, toca en directo guitarra o ukelele, percusión y flauta, y pide ayuda a los bebés y a sus familias para resolver la aventura. Existe la posibilidad de sumar un músico en escena como segundo personaje. Nadie está obligado a participar: observar también vale.</p>
+        <h4>Ejemplos de historias</h4>
+        <ul class="check-list" style="--dot-color:var(--yellow)">
+          <li><strong>El viaje de Luna la tortuga</strong> · Luna camina despacio hacia el río mientras el conejo y el pájaro corren. Descubre que todos los ritmos son válidos</li>
+          <li><strong>La maleta de las canciones</strong> · Una viajera guarda en su maleta una canción de cada país. Cada vez que la abre, los bebés viajan sin moverse</li>
+          <li><strong>La semilla de Estrella</strong> · Una jardinera tiene una semilla que no quiere crecer. Los bebés buscan agua y sol, y le cantan hasta que florece</li>
+          <li><strong>Carnaval en el Reino de los Colores</strong> · Los colores discuten por ser el más bonito. Arlequín les enseña que juntos son hermosos, y todo acaba en una gran fiesta</li>
+        </ul>
+        <h4>Adaptado a cada edad</h4>
+        <ul class="check-list" style="--dot-color:var(--yellow)">
+          <li><strong>De 0 a 12 meses:</strong> más sensorial, historia simple y música tranquila</li>
+          <li><strong>De 12 a 24 meses:</strong> más movimiento, canciones con gestos y preguntas sencillas</li>
+          <li><strong>De 24 a 36 meses:</strong> narrativa más rica, elecciones y participación en la solución</li>
+        </ul>
+        <p>Los bebés trabajan el lenguaje, el pensamiento simbólico, las emociones, la memoria y la atención. La estructura es predecible, el volumen está controlado y hay un rincón tranquilo; la propuesta puede adaptarse a bebés con discapacidad auditiva o visual. La duración y el aforo se concretan con cada entidad.</p>
+        <p>También preparamos conciertos pedagógicos para otras edades, hasta personas mayores, adaptados al espacio disponible: aula, biblioteca, salón de actos, centro cultural o patio.</p>
       </section>
     </div>
     <form class="contact-form" data-pagina="espectaculos">
@@ -2449,7 +2672,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -2467,7 +2690,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -2577,7 +2800,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -2595,7 +2818,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -2666,6 +2889,7 @@
       <span class="eyebrow">Fontanella Proyectos · Centros de mayores</span>
       <h2>Propuestas para centros de mayores</h2>
       <p>Cuidar la memoria y los recuerdos de los mayores. Oír, valorar, y reconocer su huella en las vidas y en la Historia.</p>
+      <a href="/descargas/Catalogo-Fontanella-2027.pdf" download="Catalogo-Fontanella-2027.pdf" class="hero-cta-btn">Descarga nuestro catálogo 2027</a>
     </div>
   </div>
   <div class="cat-content">
@@ -2691,23 +2915,32 @@
         </div>
       </a>
       <a class="type-card" href="/proyectos/memoria-viva/" data-scroll-to="cs-memoria-viva" data-cross-page="proyectos">
-        <div class="type-card-img-wrap"><img src="/img/d59cb80906.jpg" decoding="async" data-fill-from="a[data-scroll-to='cs-memoria-viva'] .type-card-img-wrap img" alt="Encuentro intergeneracional de Memoria Viva"></div>
+        <div class="type-card-img-wrap"><img src="/img/792a0a960a.jpg" decoding="async" data-fill-from="a[data-scroll-to='cs-memoria-viva'] .type-card-img-wrap img" alt="Una mujer mayor cuenta una historia con una caja de música en las manos"></div>
         <div class="type-card-body">
-          <span class="eyebrow c-proyectos">Intergeneracional</span>
+          <span class="eyebrow c-proyectos">Centros de mayores</span>
           <h4>Memoria Viva</h4>
-          <p>Encuentros entre niños y mayores que no se conocen, para preguntarse y sorprenderse.</p>
+          <p>Taller de narración oral para mayores: los recuerdos de cada uno se convierten en una historia de todos.</p>
           <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
         </div>
       </a>
-      <div class="type-card type-card-disabled" aria-disabled="true">
-        <div class="type-card-img-wrap placeholder" style="--ph-bg:rgba(169,118,79,0.18);"><span class="ph-icon">✨</span></div>
+      <a class="type-card" href="/proyectos/versos-de-la-generacion-del-27/" data-scroll-to="cs-versos-27" data-cross-page="proyectos">
+        <div class="type-card-img-wrap"><img src="/img/68e08b25f2.jpg" alt="Dos personas mayores conversan junto a una maleta con objetos antiguos" loading="lazy"></div>
         <div class="type-card-body">
-          <span class="eyebrow c-proyectos">En construcción</span>
-          <h4>Más propuestas</h4>
-          <p>Estamos preparando nuevas propuestas para centros de mayores. Vuelve pronto para descubrirlas.</p>
-          <span class="type-card-link">Próximamente</span>
+          <span class="eyebrow c-proyectos">Centros de mayores</span>
+          <h4>Versos de la Generación del 27</h4>
+          <p>Taller de narración oral para mayores: un verso como chispa y una historia propia en voz alta.</p>
+          <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
         </div>
-      </div>
+      </a>
+      <a class="type-card" href="/proyectos/mas-vale-tarde/" data-scroll-to="cs-mas-vale-tarde" data-cross-page="proyectos">
+        <div class="type-card-img-wrap"><img src="/img/63ecd3b6b1.jpg" alt="Grupo de personas mayores en círculo con música de guitarra" loading="lazy"></div>
+        <div class="type-card-body">
+          <span class="eyebrow c-proyectos">Programa anual</span>
+          <h4>Más vale tarde</h4>
+          <p>Un grupo estable de mayores se reúne cada semana para descubrir, expresarse y crear algo propio.</p>
+          <span class="type-card-link">Ver el programa <span class="arrow">→</span></span>
+        </div>
+      </a>
     </div>
   </div>
   <form class="contact-form" data-pagina="propuestas-mayores">
@@ -2735,7 +2968,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -2753,7 +2986,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -2865,7 +3098,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -2883,7 +3116,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -2997,7 +3230,7 @@
 
       <h4>Deja algo que permanece</h4>
       <p>Cuando el recuerdo se convierte en una canción, un texto o una grabación, deja de estar solo en la memoria de una persona y pasa a ser algo que la familia o el centro puede conservar.</p>
-      <div class="section-photo"><img src="/img/d59cb80906.jpg" decoding="async" data-fill-from="#cs-memoria-viva .section-photo img" alt="Encuentro intergeneracional de Memoria Viva, con música en directo entre niños y personas mayores" loading="lazy"></div>
+      <div class="section-photo"><img src="/img/d59cb80906.jpg" decoding="async" alt="Encuentro intergeneracional con música en directo entre niños y personas mayores" loading="lazy"></div>
 
       <p class="blog-cta"><strong>Esto es exactamente lo que trabajamos en RAÍCES y Memoria Viva: no «una tarde entretenida», sino un espacio donde la memoria de cada persona tiene un lugar real. Si diriges un centro de mayores y quieres saber más, <a href="mailto:fontanellaproducciones@gmail.com">escríbenos</a>.</strong></p>
     </section>
@@ -3074,7 +3307,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -3092,7 +3325,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -3192,7 +3425,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -3210,7 +3443,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -3314,7 +3547,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -3332,7 +3565,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -3430,7 +3663,7 @@
           <summary>Contacto</summary>
           <ul>
             <li><a href="mailto:fontanellaproducciones@gmail.com">fontanellaproducciones@gmail.com</a></li>
-            <li><a href="tel:+34656604149" class="contact-phone">+34 656 60 41 49</a></li>
+            <li><a href="tel:+34600627593" class="contact-phone">+34 600 627 593</a></li>
           </ul>
         </details>
         <a href="/blog/" data-nav="blog" class="foot-blog-link">Blog</a>
@@ -3448,7 +3681,7 @@
           <div class="faq-item"><strong>¿Qué espectáculos ofrece?</strong><p>Teatro de títeres y objetos, cuentacuentos, conciertos y videocuentos.</p></div>
           <div class="faq-item"><strong>¿Para qué edades?</strong><p>Sobre todo público infantil y familiar, con proyectos específicos para mayores.</p></div>
           <div class="faq-item"><strong>¿Dónde actúa?</strong><p>Con base en Madrid; también trabajamos en Asturias, y las propuestas audiovisuales viajan a cualquier lugar.</p></div>
-          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 656 60 41 49.</p></div>
+          <div class="faq-item"><strong>¿Cómo se contrata una función?</strong><p>Escribiendo a fontanellaproducciones@gmail.com o al +34 600 627 593.</p></div>
         </details>
       </div>
       <div class="foot-socials">
@@ -3595,12 +3828,13 @@
       eyebrow:'Espectáculos', title:'Espectáculos', cls:'c-espectaculos',
       desc:'Teatro, títere y cuentacuentos en directo.',
       links:[
+        ['El cuento de Marigorreta','#marigorreta'],
         ['Cuentacuentos & Cantacuentos','#cuentacuentos'],
         ['Títeres & Personajes','#titere'],
         ['Teatro y teatro de sombras','#teatro'],
         ['Talleres creativos','#talleres'],
         ['Narración para editoriales','#narracion-editoriales'],
-        ['Conciertos pedagógicos (próximamente)','#conciertos'],
+        ['Conciertos pedagógicos para bebés','#conciertos'],
       ]
     }
   };
@@ -3658,7 +3892,7 @@
     privacidad: { title: "Política de privacidad | Fontanella Producciones", desc: "Política de privacidad y protección de datos de Fontanella Producciones." },
     cookies: { title: "Política de cookies | Fontanella Producciones", desc: "Qué cookies y servicios externos utiliza la web de Fontanella Producciones." }
   };
-  const detailMeta = {"cs-cinco-sentidos": {"page": "proyectos", "path": "proyectos/los-cinco-sentidos", "title": "Los Cinco Sentidos | Fontanella", "desc": "Cinco sesiones para biblioteca: cada una despierta un sentido distinto y termina con un taller manual."}, "cs-cinco-elementos": {"page": "proyectos", "path": "proyectos/los-cinco-elementos", "title": "Los Cinco Elementos | Fontanella", "desc": "Un ciclo de cinco sesiones que convierte cualquier sala en un mundo entero, sin más equipo que una maleta."}, "biblioteca-vivas": {"page": "proyectos", "path": "proyectos/bibliotecas-vivas", "title": "Bibliotecas vivas | Fontanella", "desc": "Clubes de lectura, talleres de escritura y voz, y recursos que la biblioteca presta cuando quiere."}, "escuelas-cuentan": {"page": "proyectos", "path": "proyectos/escuelas-que-cuentan", "title": "Escuelas que cuentan | Fontanella", "desc": "Narración, teatro y creación colectiva integrados en el currículo, con un enfoque DUA."}, "cs-raices": {"page": "proyectos", "path": "proyectos/raices", "title": "RAÍCES | Fontanella", "desc": "Voz, memoria y una canción compuesta para el taller, solo para ese grupo."}, "cs-memoria-viva": {"page": "proyectos", "path": "proyectos/memoria-viva", "title": "Memoria Viva | Fontanella", "desc": "Encuentros entre niños y mayores que no se conocen, para preguntarse y sorprenderse."}, "videocuentos-personalizados": {"page": "videocuentos", "path": "videocuentos/videocuentos-personalizados", "title": "Videocuentos / Vídeos personalizados | Fontanella", "desc": "Cuentos narrados en vídeo, con voz, música e imagen — originales o hechos a medida."}, "audiocuentos-personalizados": {"page": "videocuentos", "path": "videocuentos/audiocuentos-personalizados", "title": "Audiocuentos / Audios personalizados | Fontanella", "desc": "Cuentos narrados en audio, con voz, música y diseño sonoro — originales o hechos a medida."}, "cuentos-papel": {"page": "videocuentos", "path": "videocuentos/cuentos-en-papel", "title": "Cuentos / Relatos en formato papel | Fontanella", "desc": "Cuentos, guiones, libros, cuadernos y guías didácticas en formato impreso."}, "cuentacuentos": {"page": "espectaculos", "path": "espectaculos/cuentacuentos-y-cantacuentos", "title": "Cuentacuentos & Cantacuentos | Fontanella", "desc": "Sesiones en vivo con canciones propias y mucha interacción con el público."}, "titere": {"page": "espectaculos", "path": "espectaculos/titeres-y-personajes", "title": "Títeres & Personajes | Fontanella", "desc": "Marionetas con nombre propio, como Oliverio o Marigorreta, que hacen preguntar hasta a los más tímidos."}, "teatro": {"page": "espectaculos", "path": "espectaculos/teatro-y-teatro-de-sombras", "title": "Teatro y teatro de sombras | Fontanella", "desc": "Formatos pequeños, fáciles de llevar a cualquier sitio; el público puede manejar las siluetas."}, "talleres": {"page": "espectaculos", "path": "espectaculos/talleres-creativos", "title": "Talleres creativos | Fontanella", "desc": "El público crea sus propios títeres y personajes con materiales reciclados."}, "narracion-editoriales": {"page": "espectaculos", "path": "espectaculos/narracion-de-libros", "title": "Narración de vuestros libros | Fontanella", "desc": "Fontanella Producciones presta su voz a libros de otras editoriales, para lanzamientos y presentaciones."}, "blog-narracion-oral-mayores": {"page": "blog", "path": "blog/por-que-la-narracion-oral-ayuda-a-las-personas-mayores", "title": "Por qué la narración oral ayuda a las personas mayores | Fontanella", "desc": "Los beneficios reales de la narración oral y los talleres de memoria en personas mayores: estimulación cognitiva, vínculo social y bienestar emocional."}, "blog-regalos-personalizados-bienestar": {"page": "blog", "path": "blog/regalos-personalizados-bienestar-emocional", "title": "Regalos personalizados y bienestar emocional | Fontanella", "desc": "Qué dice la investigación sobre por qué un regalo pensado especialmente para alguien se valora, se recuerda y se siente distinto."}};
+  const detailMeta = {"cs-cinco-sentidos": {"page": "proyectos", "path": "proyectos/los-cinco-sentidos", "title": "Los Cinco Sentidos | Fontanella", "desc": "Cinco sesiones para biblioteca: cada una despierta un sentido distinto y termina con un taller manual."}, "cs-cinco-elementos": {"page": "proyectos", "path": "proyectos/los-cinco-elementos", "title": "Los Cinco Elementos | Fontanella", "desc": "Un ciclo de cinco sesiones que convierte cualquier sala en un mundo entero, sin más equipo que una maleta."}, "biblioteca-vivas": {"page": "proyectos", "path": "proyectos/bibliotecas-vivas", "title": "Bibliotecas vivas | Fontanella", "desc": "Clubes de lectura, talleres de escritura y voz, y recursos que la biblioteca presta cuando quiere."}, "escuelas-cuentan": {"page": "proyectos", "path": "proyectos/escuelas-que-cuentan", "title": "Escuelas que cuentan | Fontanella", "desc": "Narración, teatro y creación colectiva integrados en el currículo, con un enfoque DUA."}, "cs-raices": {"page": "proyectos", "path": "proyectos/raices", "title": "RAÍCES | Fontanella", "desc": "Voz, memoria y una canción compuesta para el taller, solo para ese grupo."}, "cs-memoria-viva": {"page": "proyectos", "path": "proyectos/memoria-viva", "title": "Memoria Viva | Fontanella", "desc": "Taller de narración oral para mayores: los recuerdos de cada uno se convierten en una historia de todos."}, "videocuentos-personalizados": {"page": "videocuentos", "path": "videocuentos/videocuentos-personalizados", "title": "Videocuentos / Vídeos personalizados | Fontanella", "desc": "Cuentos narrados en vídeo, con voz, música e imagen — originales o hechos a medida."}, "audiocuentos-personalizados": {"page": "videocuentos", "path": "videocuentos/audiocuentos-personalizados", "title": "Audiocuentos / Audios personalizados | Fontanella", "desc": "Cuentos narrados en audio, con voz, música y diseño sonoro — originales o hechos a medida."}, "cuentos-papel": {"page": "videocuentos", "path": "videocuentos/cuentos-en-papel", "title": "Cuentos / Relatos en formato papel | Fontanella", "desc": "Cuentos, guiones, libros, cuadernos y guías didácticas en formato impreso."}, "cuentacuentos": {"page": "espectaculos", "path": "espectaculos/cuentacuentos-y-cantacuentos", "title": "Cuentacuentos & Cantacuentos | Fontanella", "desc": "Sesiones en vivo con canciones propias y mucha interacción con el público."}, "titere": {"page": "espectaculos", "path": "espectaculos/titeres-y-personajes", "title": "Títeres & Personajes | Fontanella", "desc": "Marionetas con nombre propio, como Oliverio o Marigorreta, que hacen preguntar hasta a los más tímidos."}, "teatro": {"page": "espectaculos", "path": "espectaculos/teatro-y-teatro-de-sombras", "title": "Teatro y teatro de sombras | Fontanella", "desc": "Formatos pequeños, fáciles de llevar a cualquier sitio; el público puede manejar las siluetas."}, "talleres": {"page": "espectaculos", "path": "espectaculos/talleres-creativos", "title": "Talleres creativos | Fontanella", "desc": "El público crea sus propios títeres y personajes con materiales reciclados."}, "narracion-editoriales": {"page": "espectaculos", "path": "espectaculos/narracion-de-libros", "title": "Narración de vuestros libros | Fontanella", "desc": "Fontanella Producciones presta su voz a libros de otras editoriales, para lanzamientos y presentaciones."}, "blog-narracion-oral-mayores": {"page": "blog", "path": "blog/por-que-la-narracion-oral-ayuda-a-las-personas-mayores", "title": "Por qué la narración oral ayuda a las personas mayores | Fontanella", "desc": "Los beneficios reales de la narración oral y los talleres de memoria en personas mayores: estimulación cognitiva, vínculo social y bienestar emocional."}, "blog-regalos-personalizados-bienestar": {"page": "blog", "path": "blog/regalos-personalizados-bienestar-emocional", "title": "Regalos personalizados y bienestar emocional | Fontanella", "desc": "Qué dice la investigación sobre por qué un regalo pensado especialmente para alguien se valora, se recuerda y se siente distinto."}, "cs-cuatro-estaciones": {"page": "proyectos", "path": "proyectos/las-cuatro-estaciones", "title": "Las Cuatro Estaciones | Fontanella", "desc": "Cuatro sesiones de cuento y taller: una estación, una emoción y una creación para llevarse a casa."}, "cs-generacion-27": {"page": "proyectos", "path": "proyectos/la-generacion-del-27-para-ninos", "title": "La Generación del 27 contada a los niños | Fontanella", "desc": "Cuentos, música y talleres para descubrir a unos jóvenes amigos para quienes la poesía era un juego."}, "cs-versos-27": {"page": "proyectos", "path": "proyectos/versos-de-la-generacion-del-27", "title": "Versos de la Generación del 27 | Fontanella", "desc": "Taller de narración oral para mayores: un verso como chispa y una historia propia en voz alta."}, "cs-mas-vale-tarde": {"page": "proyectos", "path": "proyectos/mas-vale-tarde", "title": "Más vale tarde | Fontanella", "desc": "Un grupo estable de mayores se reúne cada semana para descubrir, expresarse y crear algo propio."}, "marigorreta": {"page": "espectaculos", "path": "espectaculos/el-cuento-de-marigorreta", "title": "El cuento de Marigorreta | Fontanella", "desc": "Teatro infantil con títeres y canciones originales: el público ayuda a Marigorreta a recuperar la alegría."}, "conciertos": {"page": "espectaculos", "path": "espectaculos/conciertos-para-bebes", "title": "Conciertos pedagógicos para bebés | Fontanella", "desc": "Cuentos que suenan, historias que viven: teatro y música en directo para bebés y sus familias."}};
   const detailByPath = {};
   Object.keys(detailMeta).forEach(function(id){ detailByPath[detailMeta[id].path] = id; });
 
